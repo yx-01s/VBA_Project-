@@ -39,7 +39,7 @@ _Act 1_
 
 <img width="88" height="74" alt="Screenshot 2026-08-06 at 10 41 16 PM" src="https://github.com/user-attachments/assets/7b529edb-8314-44f9-92e9-57d12e45b44b" />
 
-Additionally, this box is a counter. This is present at every playable spreadsheet, and 
+Additionally, this box is a counter. This is present at every playable spreadsheet, and will record the number of moves, fails, attempts you've made. 
 
 _Act 2_ 
 
@@ -69,6 +69,6 @@ _Enemies & Environmental Hazards_:
 - The dark blue squares are abandoned huts. There may or may not be something in there.
 - Red squared denote teleporters. They could help you progress, or send you straight into the sand. 
 - Cross emoji (❌) denotes monsters. If you do not have a shield, you will lose energy. Otherwise, your shield will lose 1 hp when running into them. 
-- Your goal is to reach the town, doing which marks the end of the game. 
+- Your goal is to reach the town, doing which marks the end of the game. Thanks for playing! 
 
 *There are also a few easter eggs which I have hidden in this game!! 
